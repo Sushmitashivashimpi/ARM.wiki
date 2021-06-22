@@ -16,4 +16,6 @@
 
 ### Data Processing Instruction Format
 
+![Picture1](https://user-images.githubusercontent.com/59948355/122912036-8a4f0180-d375-11eb-8532-377339fd139f.png)
+
 https://user-images.githubusercontent.com/59948355/122911636-1f052f80-d375-11eb-9bfc-c465848b9577.png
