@@ -18,4 +18,28 @@
 
 ![Picture1](https://user-images.githubusercontent.com/59948355/122912036-8a4f0180-d375-11eb-8532-377339fd139f.png)
 
+### Immediate Addressing Mode
+
+The desired value is presented as a binary value in the instruction (immediate operand)
+
+Ex
+   
+  ADD  R3, R3, #1    @ R3:=R3+1
+
+  AND  R8, R7, #0xFF @ R8=R7
+
+  ADD R9, R8, #0XAB
+
+### Register  Addressing Mode
+
+The desired value is in a register and the instruction contains the register number (register operand)
+
+Ex
+
+  MOV RO, R1
+
+  ADD  R0, R1, R2
+
+  SUB R2, R1, R0
+
 
