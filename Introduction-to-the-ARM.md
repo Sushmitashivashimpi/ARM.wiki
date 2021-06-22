@@ -63,7 +63,7 @@ LSL provides the value of a register multiplied by a power of two. This instruc
 
 MOV  R0, R2, LSL #2 @ R0:=R2<<2
 
-                    @ R2 unchanged
+@ R2 unchanged
 
 Example: 0…0 0011 0000
 
@@ -71,7 +71,7 @@ Before R2=0x00000030
 
 After  R0=0x000000C0
 
-       R2=0x00000030
+R2=0x00000030
 
 ### Logical Shift Right(LSR)
  
@@ -79,7 +79,7 @@ LSR provides the unsigned value of a register divided by a variable power of tw
 
 MOV  R0, R2, LSR #2 @ R0:=R2>>2
 
-                    @ R2 unchanged
+@ R2 unchanged
 
 Example: 0…0 0011 0000
 
@@ -87,7 +87,7 @@ Before R2=0x00000030
 
 After  R0=0x0000000C
 
-       R2=0x00000030
+R2=0x00000030
 
   
 ### Arithmetic Shift Right(ASR)
@@ -96,7 +96,7 @@ ASR provides the signed value of the contents of a register divided by a power 
 
 MOV  R0, R2, ASR #2 @ R0:=R2>>2
 
-                    @ R2 unchanged
+@ R2 unchanged
 
 Example: 1010 0…0 0011 0000
 
@@ -104,7 +104,7 @@ Before R2=0xA0000030
 
 After  R0=0xE800000C
 
-       R2=0xA0000030
+R2=0xA0000030
 
 ### Rotate Right(ROR)
 
@@ -114,7 +114,7 @@ positions on the left.
 
 MOV  R0, R2, ROR #2 @ R0:=R2 rotate
 
-                    @ R2 unchanged
+@ R2 unchanged
 
 Example: 0…0 0011 0001
 
@@ -122,5 +122,5 @@ Before R2=0x00000031
 
 After  R0=0x4000000C
 
-       R2=0x00000031
+ R2=0x00000031
 
