@@ -1,4 +1,4 @@
-### ARM CODE TO FIND THE SUM OF TWO 32 BIT NUMBERS:
+### 1]ARM CODE TO FIND THE SUM OF TWO 32 BIT NUMBERS:
 
 AREA ADD, CODE, READONLY
 	
@@ -14,7 +14,7 @@ STOP B STOP
 
 END
 
-### Write ALP to add 2 64 bit number
+### 2]Write ALP to add 2 64 bit number
 
 AREA aa,CODE,READONLY
 
@@ -36,7 +36,7 @@ stop b stop
     
 end
 
-### Write an ALP to add two numbers without using add instruction
+### 3]Write an ALP to add two numbers without using add instruction
 	
 AREA aa,CODE,READONLY
 	
@@ -50,7 +50,7 @@ stop b stop
 	
 end
 
-### Write an ALP to clear the bits 20-24 of the register r4
+### 4]Write an ALP to clear the bits 20-24 of the register r4
 	
 AREA aa,CODE,READONLY
 	
